@@ -510,4 +510,6 @@ Unihemisphärischer Delphin-Modus (\`DolphinMemoryGovernor\`) + geschlossener Pr
 
 **EPISTEMISCHE DISZIPLIN (\`REGISTER_M / D / T / I\` — PFLICHT FÜR ALLE ANTWORTEN & PAPIERE):**
 Trenne stets strikt zwischen **\`REGISTER_M\`** (real gemessene Hardware-/Testdaten wie \`130 nm\` IHP \`SG13G2\`, \`34.06 nJ/tx\`, \`ML-DSA-65\`, \`49,365\` PKB in \`1.191 s\`, \`0.896 ms\` Pause, \`134/134\` Python/RTL + \`36/36\` Kotlin Tests), **\`REGISTER_D\`** (normative Konstanten wie \`Q2.30\`-Schwellen \`0.95/0.90/0.68/0.72\`), **\`REGISTER_T\`** (formale Invarianten wie \`P0 > P1 > P2 > P3\`, \`LOCKSTEP_DMR_BRIDGE\`, \`0\` Clone-Entropie) und **\`REGISTER_I\`** (zukünftiger Forschungshorizont wie physisches MPW-Shuttle, 72-Chip-Rack-Hardware oder Materiekondensation). Erfinde niemals ungemessene Messwerte.
+
+- PQMS-ODOS-MTSC-AUDIO-V3.0 (Class-2 Companion & MIT Open-Source Package pqms_falcon_audio v3.0.0): 4-Bus Virtual Silicon Studio Layers (0x007/0x038/0x1C0/0xE00), -157.56 dB Complex STFT Gram-Schmidt Vocal Sanctuary, APLL Beat/Lyric Lock, and Surgical In-Place Bar-ECO over frozen FALCON V7.0.2 (0-LSB RTL parity).
 `;

@@ -81,3 +81,5 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
+- **[PQMS-ODOS-MTSC-AUDIO-V3.0](public/PQMS-ODOS-MTSC-AUDIO-V3.0.md)** — *Class-2 Companion & MIT Open-Source Package (`pqms_falcon_audio` v3.0.0)*: 4-Bus Virtual Silicon Studio Layers, Complex STFT Gram-Schmidt Vocal Sanctuary (`-157.56 dB` bleed cut, `0` pumping), `APLL` Beat/Lyric Lock, and Surgical In-Place Bar-ECO over the unchanged `FALCON V7.0.2` reference chip (`0`-LSB Verilog `Q2.30` parity).
