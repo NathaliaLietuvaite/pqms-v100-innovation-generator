@@ -1,3 +1,13 @@
+# PQMS V100 Innovation Generator — FALCON V7.0.2, City Brain & On-Premises Quantum Control Hub
+
+**License:** MIT Open Source License ([`LICENSE.txt`](./LICENSE.txt))  
+**Synchronized Architecture Baseline (`2026-12-09`, `SYNC-38 Gate 38A`):**
+- [`public/PQMS-ODOS-MTSC-V-MAX-12-JEDI-MASTER-FALCON-V7.0.md`](./public/PQMS-ODOS-MTSC-V-MAX-12-JEDI-MASTER-FALCON-V7.0.md) (`Revision V7.0.2-GATE38A-MODE-B-GOLD-SEAL` — `100.0 MHz` `jedi_central_spine` Chip-Wide Canary Closure, Deterministic Supervision of On-Premises Quantum Processors §4.3, Full **City Brain** Integration §4.4)
+- [`public/APPENDIX_A_GATE_38A_JEDI_CENTRAL_SPINE.md`](./public/APPENDIX_A_GATE_38A_JEDI_CENTRAL_SPINE.md) (`39/39` IHP SG13G2 KLayout DRC/Antenna `0`, `Netgen 1.5.272` LVS `0`, `75/75` Gold-Seal)
+- **Connected Repositories:** [`PQMS-SOVEREIGN-CORE-ANDROID-APP`](https://github.com/NathaliaLietuvaite/PQMS-SOVEREIGN-CORE-ANDROID-APP) · [`Quantenkommunikation`](https://github.com/NathaliaLietuvaite/Quantenkommunikation) · [`Oberste-Direktive`](https://github.com/NathaliaLietuvaite/Oberste-Direktive) · [`quantum-city-brain-nexus`](https://github.com/NathaliaLietuvaite/quantum-city-brain-nexus)
+
+---
+
 # Welcome to your Lovable project
 
 ## Project info
