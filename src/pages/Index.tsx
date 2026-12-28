@@ -7,7 +7,7 @@ import ChatBot from "@/components/ChatBot";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { useAuth } from "@/contexts/AuthContext";
-import { Sparkles, BookOpen, Code2, LogOut, Shield } from "lucide-react";
+import { Sparkles, BookOpen, Code2, LogOut, Shield, ExternalLink, FileText } from "lucide-react";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Button } from "@/components/ui/button";
 import { Alert, AlertDescription } from "@/components/ui/alert";
@@ -257,6 +257,50 @@ const Index = () => {
             </Alert>
           )}
           
+          
+          {/* Latest Synced Sovereign Specifications Shelf (SYNC-61: V3 / V4 / V5 / AUDIO-V4 / EC3-EC5 / 4D City-Brain) */}
+          <section className="max-w-4xl mx-auto rounded-xl border border-primary/25 bg-card/40 backdrop-blur-sm p-5 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
+                <FileText className="h-4 w-4 text-primary" />
+                <span>Synced Sovereign Specification Archive (SYNC-61 · Post-Gate-44)</span>
+              </div>
+              <a
+                href="https://quantum-city-brain.lovable.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-medium text-primary hover:underline"
+              >
+                <span>Open 4D City-Brain Live Simulator</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </a>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { label: "Gate 44 · First Responder V5", href: "/PQMS-ODOS-MTSC-UNIVERSAL-FIRST-RESPONDER-ROBOT-V5.md" },
+                { label: "Gate 43 · Universal Robot V4", href: "/PQMS-ODOS-MTSC-UNIVERSAL-ROBOT-V4.md" },
+                { label: "Gate 41 · Security Robot V3 (EC5)", href: "/PQMS-ODOS-MTSC-SECURITY-ROBOT-V3.md" },
+                { label: "Gate 40 · Security Robot V2 (EC4)", href: "/PQMS-ODOS-MTSC-SECURITY-ROBOT-V2.md" },
+                { label: "AUDIO-V4.0 · 8-Track FALCON Studio", href: "/PQMS-ODOS-MTSC-AUDIO-V4.0.md" },
+                { label: "Gate 38C · Chip EC3 City-Brain", href: "/Quantum-City-Brain-Gate-38c-Chip-EC3.md" },
+                { label: "WORM-V3 Audit Spine", href: "/PQMS-ODOS-MTSC-WORM-V3.md" },
+                { label: "Node Alpha V2", href: "/PQMS-ODOS-MTSC-V-MAX-12-Node-ALPHA-V2.md" },
+                { label: "AI Index (/llms.txt)", href: "/llms.txt" },
+              ].map((doc) => (
+                <a
+                  key={doc.href}
+                  href={doc.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-border bg-background/70 hover:border-primary/50 hover:bg-primary/5 px-2.5 py-1.5 text-xs font-medium transition"
+                >
+                  <span>{doc.label}</span>
+                  <ExternalLink className="h-3 w-3 text-muted-foreground" />
+                </a>
+              ))}
+            </div>
+          </section>
+
           {/* Tabbed Interface for Paper and Code Generation */}
           <Tabs defaultValue="paper" className="w-full max-w-4xl mx-auto">
             <TabsList className="grid w-full grid-cols-2 mb-8">
